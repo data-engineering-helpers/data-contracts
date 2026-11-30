@@ -68,6 +68,7 @@ Data contracts
   * [OpenDataMesh](#opendatamesh)
   * [Datacontract\.com specification and CLI](#datacontractcom-specification-and-cli)
   * [Bitol \- Open Data Contract Standard (ODCS)](#bitol---open-data-contract-standard-odcs)
+  * [odcr \- Open Data Contract Runtime](#odcr---open-data-contract-runtime)
   * [PayPal data contract templates](#paypal-data-contract-templates)
   * [PolyExpose: a simplistic Polyglot data tool](#polyexpose-a-simplistic-polyglot-data-tool)
   * [SQLMesh](#sqlmesh)
@@ -762,6 +763,18 @@ In the future, individual teams will own their own data. Data engineering will o
 * Overview: A data contract defines the agreement between a data producer and consumers.
   A data contract contains several sections: fundamentals, schema, data quality,
   Service-level agreement (SLA), security & stakeholders, custom properties
+
+## odcr - Open Data Contract Runtime
+* GitHub page: https://github.com/sulfibashy/odcr
+* Documentation: https://sulfibashy.github.io/odcr/
+* PyPI: https://pypi.org/project/odcr/
+* Open-source (Apache 2.0) runtime that enforces
+  [ODCS](#bitol---open-data-contract-standard-odcs) v3 data contracts where data lands,
+  as a quality gate in batch, CDC, streaming (Kafka, Event Hubs) and file pipelines,
+  on 27 platforms (SQL Server, Oracle, PostgreSQL, Databricks, Snowflake, BigQuery, DuckDB, ...)
+* Implements the ODCS quality rules, freshness and retention from `slaProperties`,
+  source-to-target reconciliation, an observe mode for rolling contracts out,
+  and integrations for Airflow, Dagster and Prefect
 
 ## PayPal data contract templates
 * Homepage: https://github.com/paypal/data-contract-template
